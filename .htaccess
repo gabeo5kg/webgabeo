@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Khi truy cập /shopgabeo -> chuyển vào /shopgabeo/public/
+  RewriteRule ^$ public/ [L]
+
+  # Mọi thứ khác -> đẩy vào public/
+  RewriteRule (.*) public/$1 [L]
+</IfModule>

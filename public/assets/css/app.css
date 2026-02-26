@@ -1,0 +1,541 @@
+/* ===== Gabeo Shopacc – Light theme (Adidas-like) ===== */
+:root{
+  --text:#111; --muted:#6b7280; --primary:#000; --accent:#0f172a;
+  --bg:#fff; --panel:#fff; --line:#e5e7eb;
+}
+*{box-sizing:border-box} html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
+
+/* Promo bar */
+.promo{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 10px}
+
+/* Header / NAV */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.container{max-width:1200px;margin:0 auto;padding:0 16px}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.brand{font-weight:800;letter-spacing:.5px}
+.nav a{color:#111;text-decoration:none;font-weight:600}
+.nav .menu{display:flex;gap:18px;flex:1}
+.search{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search input{width:260px;padding:10px 12px;border:1px solid var(--line);border-radius:999px}
+.icon-btn{border:1px solid var(--line);border-radius:999px;padding:8px 10px;display:inline-flex;align-items:center;gap:6px;background:#fff}
+/* ==== Nút giỏ hàng và đăng nhập ==== */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border-radius: 25px;
+  background: #facc15;          /* vàng đậm (Tailwind amber-400) */
+  border: 1px solid #eab308;    /* vàng nhấn */
+  color: #111 !important;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(250, 204, 21, 0.4);
+}
+
+.icon-btn:hover {
+  background: #fde047;          /* sáng hơn khi hover */
+  box-shadow: 0 4px 10px rgba(250, 204, 21, 0.6);
+  transform: translateY(-2px);
+}
+
+.icon-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(250, 204, 21, 0.3) inset;
+}
+
+
+/* ==== Nút menu màu xanh lá cây nhạt ==== */
+.menu a {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 50px !important;     /* Bo tròn */
+  border: 1px solid #a7f3d0;          /* Viền xanh lá nhạt */
+  background: #d1fae5;                /* Nền xanh lá nhạt (mint green) */
+  color: #065f46;                     /* Chữ xanh lá đậm */
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.menu a:hover {
+  background: #a7f3d0;                /* đậm hơn khi hover */
+  border-color: #6ee7b7;
+  box-shadow: 0 3px 10px rgba(16,185,129,0.25);
+  transform: translateY(-1px);
+}
+
+.menu a:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(16,185,129,0.3) inset;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+/* Brand highlight */
+header .brand--highlight {
+  color:#e11d48 !important;      /* ép đỏ */
+  font-size:2em !important;      /* gấp 2 cỡ */
+  line-height:1;
+  font-weight:900;
+  text-transform:uppercase;
+  margin-right:24px;
+  padding-right:16px;
+  border-right:1px solid #e5e7eb;
+}
+
+/* Hero banner */
+.hero{position:relative;margin:12px 0 24px}
+.hero .img{height:420px;border-radius:12px;background:#ddd url('../img/hero.jpg') center/cover no-repeat}
+.hero .overlay{position:absolute;left:40px;bottom:40px;color:#fff;max-width:600px}
+.hero .title{font-size:44px;line-height:1.1;margin:0 0 8px;font-weight:900;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hero .subtitle{margin:0 0 14px;font-size:16px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.btn{display:inline-block;padding:10px 16px;border:1px solid #111;background:#111;color:#fff;border-radius:999px;text-decoration:none;font-weight:700}
+
+/* Section */
+.section-title{font-size:22px;margin:8px 0 12px}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;transition:transform .12s ease, box-shadow .12s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.06)}
+.card .thumb{height:170px;background:#f3f4f6 center/cover no-repeat}
+.card .body{padding:12px}
+.card .title{margin:0 0 6px;font-size:18px;font-weight:800}
+.card .muted{color:var(--muted);font-size:14px;margin:0}
+.card .actions{margin-top:12px;display:flex;gap:8px}
+
+/* Footer */
+footer{border-top:1px solid var(--line);margin-top:28px}
+footer .container{padding:18px 0}
+
+/* ==== Light-blue / Violet gradient theme ==== */
+body {
+  background: linear-gradient(180deg, #eef3ff 0%, #e8e7ff 60%, #f6f7ff 100%);
+  color: #111;
+}
+
+/* Header & Footer hòa với nền */
+header {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #d0d4f2;
+}
+footer {
+  background: rgba(255,255,255,0.85);
+  border-top: 1px solid #d0d4f2;
+}
+
+/* Thẻ card bán acc */
+.card {
+  background: rgba(255,255,255,0.8);
+  border: 1px solid #d8dbf4;
+  box-shadow: 0 6px 20px rgba(128,138,255,0.15);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(120,120,255,0.25);
+}
+
+/* Chữ phụ */
+.card .muted { color:#555; }
+
+/* Nút bấm (hồng-tím chuyển xanh dương) */
+.btn {
+  background: linear-gradient(135deg, #7b61ff 0%, #3b82f6 50%, #22d3ee 100%);
+  border: none;
+  color: #fff;
+  font-weight:600;
+  box-shadow:0 2px 10px rgba(59,130,246,0.3);
+  transition: all .15s ease;
+}
+.btn:hover {
+  transform:translateY(-1px);
+  box-shadow:0 4px 14px rgba(59,130,246,0.5);
+  opacity:.9;
+}
+
+/* Thanh promo đen cho nổi */
+.promo {
+  background:#000;
+  color:#fff;
+  letter-spacing:.3px;
+}
+
+/* ==== Noel update ==== */
+#snow {
+  position: fixed; left: 0; top: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+/* Bông tuyết dày, rơi nhanh */
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: white;
+  font-size: var(--size,14px);
+  opacity: .95;
+  filter: drop-shadow(0 0 8px rgba(255,255,255,.8));
+  animation: fall var(--dur,6s) linear forwards;
+  left: var(--x,50vw);
+}
+@keyframes fall {
+  0% { transform: translateY(-10px) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: .3; }
+}
+
+/* Ông già Noel chỉ lên-xuống */
+.noel-santa {
+  position: fixed;
+  width: 200px;
+  z-index: 9;
+  left: 10px;              /* cố định bên trái */
+  top: 100px;
+  animation: santa-bob 4s ease-in-out infinite;
+}
+@keyframes santa-bob {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
+/* Hai ông già Noel hai bên */
+.noel-santa.left  { left: 10px; }
+.noel-santa.right { left: auto; right: 10px; animation-delay: 2s; }
+
+/* Cây thông & xe trượt to gấp đôi */
+.noel-tree {
+  position: fixed;
+  bottom: 0; left: 10px;
+  width: 280px;             /* gấp đôi 140px */
+  z-index: 8;
+}
+.noel-sleigh {
+  position: fixed;
+  bottom: 0; right: 10px;
+  width: 300px;             /* gấp đôi 150px */
+  z-index: 8;
+}
+
+/* ===== Brand area with Snowman & Gift ===== */
+.brand-wrap{
+  display:flex; align-items:center; gap:12px;
+  padding:6px 10px; border:1px solid #e7e9ff; border-radius:12px;
+  background:linear-gradient(180deg,#ffffffaa,#f8f7ffcc);
+  box-shadow:0 6px 16px rgba(120,120,255,.15);
+}
+
+/* Snowman card */
+.snowman-card{
+  width:64px; height:64px; padding:6px;
+  border:1px solid #d8dbf4; border-radius:12px; background:#fff;
+  display:flex; align-items:center; justify-content:center;
+}
+.snowman{ position:relative; width:44px; height:44px; }
+.snowman .head,.snowman .body{
+  position:absolute; left:50%; transform:translateX(-50%);
+  background:#fff; border:1px solid #cfd6ff; border-radius:50%;
+  box-shadow: inset 0 -6px 14px rgba(120,120,255,.12);
+}
+.snowman .head{ top:2px; width:20px; height:20px; z-index:2; }
+.snowman .body{ bottom:0; width:28px; height:28px; }
+.snowman .eye{ position:absolute; top:8px; width:3px; height:3px; background:#111; border-radius:50%; }
+.snowman .eye.l{ left:6px; } .snowman .eye.r{ right:6px; }
+.snowman .nose{ position:absolute; top:11px; left:50%; transform:translateX(-50%);
+  width:0; height:0; border-left:5px solid #f97316; border-top:3px solid transparent; border-bottom:3px solid transparent; }
+.snowman .hat{ position:absolute; top:-2px; left:50%; transform:translateX(-50%) rotate(2deg);
+  width:18px; height:8px; background:#111; border-radius:2px; box-shadow:0 2px 0 #e11d48 inset; }
+.snowman .scarf{ position:absolute; top:18px; left:50%; transform:translateX(-50%);
+  width:22px; height:6px; background:#e11d48; border-radius:4px; }
+
+/* Gift box */
+.gift-card{
+  width:64px; height:64px; padding:6px;
+  border:1px solid #d8dbf4; border-radius:12px; background:#fff;
+  display:flex; align-items:center; justify-content:center;
+}
+.gift{ position:relative; width:38px; height:34px; background:#ff6b6b; border-radius:6px; }
+.gift-top{ position:absolute; top:-10px; left:50%; transform:translateX(-50%);
+  width:44px; height:12px; background:#ff8fa3; border-radius:6px 6px 0 0; }
+.gift .rib.v{ position:absolute; top:0; left:50%; transform:translateX(-50%); width:6px; height:100%; background:#fff; }
+.gift .rib.h{ position:absolute; top:14px; left:0; height:6px; width:100%; background:#fff; }
+
+/* ===== Framed Tree & Sleigh (fixed corners) ===== */
+.deco-card{
+  position:fixed; bottom:8px; z-index:8;
+  width:320px; height:220px; padding:10px;
+  border:1px solid #d8dbf4; border-radius:16px; background:rgba(255,255,255,.9);
+  box-shadow:0 10px 26px rgba(120,120,255,.2);
+  display:flex; align-items:center; justify-content:center;
+}
+.deco-card.left{ left:12px; }
+.deco-card.right{ right:12px; }
+.deco-card .deco-img{ max-width:100%; max-height:100%; object-fit:contain; }
+
+/* Nếu muốn nhỏ lại trên mobile */
+@media (max-width: 900px){
+  .deco-card{ width:220px; height:150px; }
+  .brand-wrap{ gap:8px; }
+  .snowman-card,.gift-card{ width:56px; height:56px; }
+}
+
+/* ==== Thanh topbar full-width màu xanh nước biển nhạt ==== */
+.topbar{
+  position: sticky;        /* dính trên cùng khi scroll (tuỳ thích) */
+  top: 0;
+  z-index: 50;
+  background: #e0f2fe;     /* xanh nước biển nhạt phủ toàn chiều ngang */
+  box-shadow: 0 1px 0 #d1e7fb;
+}
+
+/* Container bên trong không còn nền riêng/bo góc nữa */
+.topbar .container.nav{
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 10px 16px;      /* giữ khoảng cách trong thanh */
+}
+
+/* (Tuỳ chọn) hiệu ứng ánh sáng quét rất nhẹ trên topbar */
+.topbar::after{
+  content:"";
+  position: absolute;
+  left:-30%;
+  top:0;
+  width:160%;
+  height:100%;
+  background: radial-gradient(1200px 50% at 30% -40%, rgba(255,255,255,.35), rgba(255,255,255,0));
+  pointer-events:none;
+  animation: topbarSweep 12s linear infinite;
+  opacity:.5;
+}
+@keyframes topbarSweep{
+  0%{ transform: translateX(-10%); }
+  100%{ transform: translateX(10%); }
+}
+/* Card form vàng tròn cho đăng ký/đăng nhập */
+.auth-card{
+  background: #fffbe6;                 /* vàng nhạt */
+  border: 1px solid #facc15;           /* viền vàng */
+  border-radius: 16px;
+  padding: 16px;
+  max-width: 560px;
+  box-shadow: 0 8px 24px rgba(250, 204, 21, 0.15);
+}
+.auth-card input{
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+/* === ĐĂNG NHẬP ĐẸP TO Ở GIỮA === */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  padding-top: 40px;
+}
+
+.auth-box {
+  background: #fff8dc;
+  border: 3px solid #facc15;
+  border-radius: 20px;
+  padding: 40px 60px;
+  width: 420px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.auth-box h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.auth-box input[type="text"],
+.auth-box input[type="password"],
+.auth-box input[type="email"] {
+  width: 90%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.auth-box input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59,130,246,0.4);
+}
+
+.auth-box .btn-login {
+  width: 90%;
+  background: linear-gradient(135deg, #facc15, #eab308);
+  border: none;
+  border-radius: 10px;
+  color: #111;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-box .btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.auth-box .register-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-weight: 500;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.auth-box .register-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+/* ==== Dark override: nền đen toàn site ==== */
+:root{
+  --text:#f5f5f5;      /* chữ sáng */
+  --muted:#9ca3af;
+  --line:#06d1f5;
+}
+
+body{
+  background:#000 !important;
+  color:var(--text) !important;
+}
+
+/* Header & footer tối lại cho hợp nền đen */
+header{
+  background:#0a0a0a !important;
+  border-bottom:1px solid #1f2937 !important;
+}
+footer{
+  background:#0a0a0a !important;
+  border-top:1px solid #1f2937 !important;
+}
+
+/* Thẻ card tối màu */
+.card{
+  background:#111 !important;
+  border:1px solid #1f2937 !important;
+  box-shadow:0 6px 20px rgba(0,0,0,.35) !important;
+}
+.card .muted{ color:#9ca3af !important; }
+
+/* Ô hero không bị gradient tím cũ ảnh hưởng */
+.hero{ background:none !important; }
+.hero .overlay .title,
+.hero .overlay .subtitle{ color:#fff; }
+
+/* Input search/viền tiệp nền tối */
+.search input{
+  background:#0b0b0b !important;
+  border:1px solid #1f2937 !important;
+  color:#e5e7eb !important;
+}
+
+/* Nút giữ contrast tốt trên nền đen */
+.btn{
+  color:#fff !important;
+  box-shadow:0 2px 10px rgba(0,0,0,.5) !important;
+}
+
+/* Menu pill xanh lá vẫn dùng được trên nền đen */
+.menu a{
+  border-color:#10b98133 !important;
+  background:#10b98122 !important;
+  color:#d1fae5 !important;
+}
+
+/* Icon button vàng nổi bật trên nền đen */
+.icon-btn{
+  background:#facc15 !important;
+  border-color:#eab308 !important;
+  color:#111 !important;
+}
+
+
+
+/* ==== FBI WARNING góc trên phải ==== */
+.fbi-warning {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #ff0000;
+  font-size: 72px; /* 🔥 to gấp đôi */
+  font-weight: 900;
+  text-transform: uppercase;
+  text-shadow: 0 0 18px rgba(255, 0, 0, 0.9);
+  animation: flash-red 1.5s ease-in-out infinite;
+  z-index: 5;
+}
+
+/* Hiệu ứng chớp nháy đỏ */
+@keyframes flash-red {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* Giữ hero relative để .fbi-warning bám đúng vị trí */
+.hero {
+  position: relative;
+}
+.hero .img {
+  position: relative;
+}
+
+
+
+/* ==== Hai khung tròn góc phải dưới ==== */
+.corner-avatars {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  z-index: 9999;
+}
+
+.circle-avatar {
+  width: 270px;        /* to gấp 3 lần ~90x3 */
+  height: 270px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle-avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.8);
+}
+
